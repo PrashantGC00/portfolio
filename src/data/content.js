@@ -37,6 +37,11 @@ export const experience = [
       "React",
       "TypeScript",
       "TanStack Query",
+      "Redux",
+      "React Hook Form",
+      "React Router",
+      "Jest",
+      "Lighthouse",
       "Hono",
       "Prisma",
       "PostgreSQL",
@@ -87,6 +92,24 @@ export const experience = [
 export const projects = [
   {
     index: "1",
+    name: "Agent Chat",
+    media: ["/projects/agentchat_1.png", "/projects/agentchat_2.png"],
+    description:
+      "A chat app for Google Gemini: replies stream into a React UI over server-sent events, and conversations are saved in PostgreSQL so you can come back to them.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Hono",
+      "Prisma",
+      "PostgreSQL",
+      "Gemini",
+      "Vitest",
+    ],
+  },
+  {
+    index: "2",
     name: "JSON Tree Visualizer",
     media: ["/projects/json-tree.png"],
     description:
@@ -94,7 +117,7 @@ export const projects = [
     stack: ["Go"],
   },
   {
-    index: "2",
+    index: "3",
     name: "Snake, in C",
     media: ["/projects/snake.png", "/projects/snake_2.png"],
     description:
@@ -103,7 +126,7 @@ export const projects = [
     href: "https://github.com/PrashantGC00/snake_game",
   },
   {
-    index: "3",
+    index: "4",
     name: "Naval War College CMS",
     media: ["/projects/nwc_1.png", "/projects/nwc_2.png"],
     description:
@@ -123,7 +146,7 @@ export const projects = [
     ],
   },
   {
-    index: "4",
+    index: "5",
     name: "11 hype",
     media: ["/projects/11hype_1.png", "/projects/11hype_2.png"],
     description:
@@ -142,7 +165,7 @@ export const projects = [
     ],
   },
   {
-    index: "5",
+    index: "6",
     name: "MyScript",
     media: ["/projects/myscript_1.png", "/projects/myscript_2.png"],
     description:
@@ -151,7 +174,7 @@ export const projects = [
   },
 
   {
-    index: "6",
+    index: "7",
     name: "Share Image",
     media: [
       "/projects/shareimage_1.png",
@@ -165,7 +188,7 @@ export const projects = [
   },
 
   {
-    index: "7",
+    index: "8",
     name: "Duel Wordle",
     media: [
       "/projects/wordle_1.png",
