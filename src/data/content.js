@@ -9,7 +9,7 @@ export const profile = {
       label: "LinkedIn",
       href: "https://www.linkedin.com/in/prashant-g-c-07814231a/",
     },
-    { label: "Email", href: "mailto:gcprashant555@gmail.com" },
+    { label: "Email", href: "mailto:gcprashant273@gmail.com" },
   ],
 };
 
