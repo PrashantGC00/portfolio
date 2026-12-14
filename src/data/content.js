@@ -37,6 +37,8 @@ export const experience = [
       "Designed application architecture and database schemas, and integrated MySQL and PostgreSQL data layers with Prisma ORM.",
       "Implemented authentication and authorisation with Keycloak (OAuth 2.0 / OpenID Connect).",
       "Built reusable UI components on Radix UI primitives, with dynamic forms in Formik and React Hook Form.",
+      "Designed a drill-planning system for 11 Hype, a client platform for professional football coaches, by packaging the open source Excalidraw editor and integrating it into the codebase. Coaches can draw up drills, save drafts and share them with their players.",
+      "Built role-based user profiles for 11 Hype, and document storage for club profiles on Wasabi.",
     ],
     stack: [
       "React",
@@ -56,6 +58,8 @@ export const experience = [
       "PostgreSQL",
       "MySQL",
       "Keycloak",
+      "Excalidraw",
+      "Wasabi",
       "Redis",
       "MongoDB",
       "UML"
