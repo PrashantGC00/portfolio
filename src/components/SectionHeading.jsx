@@ -1,6 +1,6 @@
 export default function SectionHeading({ label }) {
   return (
-    <h2 className="relative flex items-baseline gap-2 h-full font-mono text-lg font-medium text-paper mb-6 sticky top-0 -mt-3 z-10">
+    <h2 className="relative flex items-baseline gap-2 h-full text-lg font-medium text-paper mb-6 sticky top-0 -mt-3 z-10">
       <span
         className="absolute inset-0 bg-ink/20 backdrop-blur-[4px] transition-colors duration-300 ease-in-out"
         style={{

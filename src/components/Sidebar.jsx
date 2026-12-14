@@ -5,10 +5,10 @@ export default function Sidebar() {
   return (
     <header className="lg:fixed lg:top-0 lg:left-0 lg:h-screen lg:w-[300px] px-8 py-14 lg:py-16 flex flex-col justify-between">
       <div className="reveal">
-        <p className="font-mono text-sm text-teal mb-3">
+        <p className="text-sm text-teal mb-3">
           <span className="punct">{'{'}</span> hello world <span className="punct">{'}'}</span>
         </p>
-        <h1 className="text-3xl font-semibold tracking-tight text-paper font-mono">
+        <h1 className="text-3xl font-semibold tracking-tight text-paper">
           {profile.name}
         </h1>
         <p className="mt-2 text-paper-dim">{profile.role}</p>
@@ -19,13 +19,13 @@ export default function Sidebar() {
         <a
           href="/Prashant GC Resume.pdf"
           download="Prashant GC Resume.pdf"
-          className="mt-6 inline-flex items-center gap-2 rounded border border-ink-line px-4 py-2 font-mono text-sm text-paper-dim transition-colors hover:border-brass/60 hover:text-brass"
+          className="mt-6 inline-flex items-center gap-2 rounded border border-ink-line px-4 py-2 text-sm text-paper-dim transition-colors hover:border-brass/60 hover:text-brass"
         >
           Download CV
         </a>
 
         <nav className="mt-10 hidden lg:block" aria-label="Section navigation">
-          <ul className="space-y-4 font-mono text-sm">
+          <ul className="space-y-4 text-sm">
             {nav.map((item, i) => (
               <li key={item.key}>
                 <a
@@ -47,7 +47,7 @@ export default function Sidebar() {
         <div className='my-4'>
           <ThemeToggle />
         </div>
-        <ul className="flex gap-5 font-mono text-xs text-paper-dim mt-12 lg:mt-0">
+        <ul className="flex gap-5 text-xs text-paper-dim mt-12 lg:mt-0">
 
 
           {profile.socials.map((s) => (

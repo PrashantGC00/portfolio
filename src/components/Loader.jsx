@@ -14,7 +14,7 @@ function Loader() {
         }`}
       aria-hidden={!active}
     >
-      <span className="font-mono text-xs text-paper-dim tracking-widest uppercase">
+      <span className="text-xs text-paper-dim tracking-widest uppercase">
         loading models please wait...
       </span>
       <div className="h-px w-40 bg-ink-line overflow-hidden">
@@ -23,7 +23,7 @@ function Loader() {
           style={{ width: `${displayProgress}%` }}
         />
       </div>
-      <span className="font-mono text-xs text-brass tabular-nums">
+      <span className="text-xs text-brass tabular-nums">
         {Math.round(displayProgress)}% · {readyCount}/{totalCount} models
       </span>
     </div>

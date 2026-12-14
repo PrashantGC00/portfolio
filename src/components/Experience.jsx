@@ -9,7 +9,7 @@ export default function Experience() {
         {experience.map((job) => (
           <article key={job.index} className="py-6 first:pt-0 group">
             <div className="flex gap-4">
-              <span className="font-mono text-sm text-paper-faint pt-1 shrink-0">
+              <span className="text-sm text-paper-faint pt-1 shrink-0">
                 [{job.index}]
               </span>
               <div className="flex-1">
@@ -17,7 +17,7 @@ export default function Experience() {
                   <h3 className="font-medium text-paper">
                     {job.role} <span className="text-paper-dim">· {job.org}</span>
                   </h3>
-                  <span className="font-mono text-xs text-paper-faint whitespace-nowrap">
+                  <span className="text-xs text-paper-faint whitespace-nowrap">
                     {job.period}
                   </span>
                 </div>
@@ -30,7 +30,7 @@ export default function Experience() {
                   {job.stack.map((s) => (
                     <li
                       key={s}
-                      className="font-mono text-xs text-teal bg-ink-surface border border-ink-line rounded px-2 py-0.5"
+                      className="text-xs text-teal bg-ink-surface border border-ink-line rounded px-2 py-0.5"
                     >
                       {s}
                     </li>

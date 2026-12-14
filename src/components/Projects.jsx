@@ -18,7 +18,7 @@ export default function Projects() {
             className="group relative rounded-lg border border-ink-line bg-ink-surface p-5 text-left transition-colors hover:border-brass/60"
           >
             <div className="flex items-start gap-4">
-              <span className="font-mono text-sm text-paper-faint pt-0.5 shrink-0">
+              <span className="text-sm text-paper-faint pt-0.5 shrink-0">
                 [{p.index}]
               </span>
               <div className="flex-1">
@@ -28,7 +28,7 @@ export default function Projects() {
                 <p className="mt-1.5 text-sm text-paper-dim leading-relaxed">{p.description}</p>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {p.stack.map((s) => (
-                    <li key={s} className="font-mono text-xs text-teal">
+                    <li key={s} className="text-xs text-teal">
                       {s}
                       {s !== p.stack[p.stack.length - 1] ? <span className="text-paper-faint">,</span> : null}
                     </li>

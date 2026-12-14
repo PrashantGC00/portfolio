@@ -14,7 +14,7 @@ export default function ProjectModal({ project, onClose }) {
           )}
           <div className="flex items-start gap-3">
             {project.index != null && (
-              <span className="font-mono text-sm text-paper-faint pt-0.5 shrink-0">
+              <span className="text-sm text-paper-faint pt-0.5 shrink-0">
                 [{project.index}]
               </span>
             )}
@@ -26,7 +26,7 @@ export default function ProjectModal({ project, onClose }) {
           {project.stack && project.stack.length > 0 && (
             <ul className="mt-4 flex flex-wrap gap-2">
               {project.stack.map((s, i) => (
-                <li key={s} className="font-mono text-xs text-teal">
+                <li key={s} className="text-xs text-teal">
                   {s}
                   {i !== project.stack.length - 1 ? (
                     <span className="text-paper-faint">,</span>
@@ -35,7 +35,7 @@ export default function ProjectModal({ project, onClose }) {
               ))}
             </ul>
           )}
-          <div className="mt-6 flex flex-wrap gap-4 font-mono text-xs text-paper-dim">
+          <div className="mt-6 flex flex-wrap gap-4 text-xs text-paper-dim">
             {project.href && (
               <a
                 href={project.href}
