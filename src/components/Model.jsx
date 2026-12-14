@@ -30,13 +30,13 @@ function readCssColor(varName, fallbackHex) {
 }
 
 const DARK_MODE_MATERIAL_MAP = {
-  '02___Default': { var: '--color-ink-surface', fallback: '#2a2a28' },
-  dark_beige: { var: '--color-ink-soft', fallback: '#3a3733' },
-  dark_grey: { var: '--color-ink', fallback: '#1c1b19' },
-  darker_beige: { var: '--color-ink', fallback: '#171614' },
-  darkest_beige: { var: '--color-ink', fallback: '#0f0e0d' },
-  light_beige: { var: '--color-ink-surface', fallback: '#2f2c28' },
-  lighter_beige: { var: '--color-ink-soft', fallback: '#403c36' },
+  '02___Default': { var: '--model-light', fallback: '#242424' },
+  dark_beige: { var: '--model-mid', fallback: '#242424' },
+  dark_grey: { var: '--model-dark', fallback: '#242424' },
+  darker_beige: { var: '--model-dark', fallback: '#242424' },
+  darkest_beige: { var: '--model-dark', fallback: '#242424' },
+  light_beige: { var: '--model-light', fallback: '#242424' },
+  lighter_beige: { var: '--model-mid', fallback: '#242424' },
 }
 
 const COLOR_TRANSITION_SPEED = 3.5

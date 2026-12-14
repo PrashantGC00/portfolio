@@ -54,7 +54,7 @@ export default function Background3D() {
         camera={{ position: [3, 2, 5], fov: 40 }}
         gl={{ antialias: true, alpha: true }}
         dpr={[1, 1.5]}
-        className='cursor-grab active:cursor-grabbing'
+        className='grayscale cursor-grab active:cursor-grabbing'
       >
         <OrbitControls
           enableZoom={false}
@@ -76,7 +76,7 @@ export default function Background3D() {
           shadow-camera-bottom={-3}
           shadow-bias={-0.0005}
         />
-        <directionalLight position={[-4, -2, -3]} intensity={0.2} color="#5FB3AE" />
+        <directionalLight position={[-4, -2, -3]} intensity={0.2} color="#ffffff" />
         <Suspense fallback={null}>
           <Model scale={modelScale} />
           <ContactShadows
@@ -85,7 +85,7 @@ export default function Background3D() {
             scale={10}
             blur={2.4}
             far={2.5}
-            color="#8a795d"
+            color="#777777"
           />
         </Suspense>
       </Canvas>

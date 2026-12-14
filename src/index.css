@@ -5,37 +5,42 @@
 :root {
   color-scheme: light;
 
-  --color-ink: 246 241 231;
-  --color-ink-soft: 239 232 217;
-  --color-ink-surface: 236 231 239;
-  --color-ink-line: 219 211 226;
+  --color-ink: 247 247 245;
+  --color-ink-soft: 239 239 237;
+  --color-ink-surface: 255 255 255;
+  --color-ink-line: 222 222 219;
 
-  --color-paper: 48 44 56;
-  --color-paper-dim: 107 101 114;
-  --color-paper-faint: 157 150 166;
+  --color-paper: 10 10 10;
+  --color-paper-dim: 82 82 82;
+  --color-paper-faint: 108 108 108;
 
-  --color-brass: 124 143 184;
-  --color-brass-bright: 157 176 209;
+  --color-brass: 10 10 10;
+  --color-brass-bright: 64 64 64;
 
-  --color-teal: 185 140 163;
+  --color-teal: 82 82 82;
 }
 
 .dark {
   color-scheme: dark;
 
-  --color-ink: 28 26 34;
-  --color-ink-soft: 36 33 43;
-  --color-ink-surface: 42 39 50;
-  --color-ink-line: 61 56 71;
+  --color-ink: 10 10 10;
+  --color-ink-soft: 18 18 18;
+  --color-ink-surface: 20 20 20;
+  --color-ink-line: 42 42 42;
 
-  --color-paper: 241 236 227;
-  --color-paper-dim: 199 192 203;
-  --color-paper-faint: 143 136 155;
+  --color-paper: 250 250 250;
+  --color-paper-dim: 170 170 170;
+  --color-paper-faint: 138 138 138;
 
-  --color-brass: 143 160 196;
-  --color-brass-bright: 180 196 227;
+  --color-brass: 250 250 250;
+  --color-brass-bright: 212 212 212;
 
-  --color-teal: 201 156 178;
+  --color-teal: 170 170 170;
+
+  /* 3D computer: lighter than the page so it doesn't vanish into it. */
+  --model-dark: 28 28 28;
+  --model-mid: 36 36 36;
+  --model-light: 44 44 44;
 }
 
 html {
