@@ -163,7 +163,7 @@ export const projects = [
     name: "11 hype",
     media: ["/projects/11hype_1.png", "/projects/11hype_2.png"],
     description:
-      "Worked on both the frontend and backend of a production marketplace application, building scalable features and maintaining the platform.",
+      "A client platform for professional football coaches. Integrated the open source Excalidraw editor as a drill-planning system, so coaches can draw up drills, save drafts and share them with their players. Also built role-based user profiles and document storage for club profiles on Wasabi.",
     stack: [
       "React",
       "OpenStreetMaps",
