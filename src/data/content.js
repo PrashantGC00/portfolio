@@ -28,17 +28,26 @@ export const about = [
 export const experience = [
   {
     index: "1",
-    role: "Full-Stack Developer",
+    role: "Full Stack Developer",
     org: "Acid Integrations",
     period: "May 2025 — Oct 2026",
-    summary:
-      "Developing and maintaining production web applications, contributing across the frontend and backend in a collaborative team environment.",
+    points: [
+      "Built and maintained CMS features across the stack in TypeScript, React, Node.js, Express and Hono.",
+      "Managed state and data fetching with Redux and React Query. Tested components with Jest and audited page performance with Lighthouse.",
+      "Designed application architecture and database schemas, and integrated MySQL and PostgreSQL data layers with Prisma ORM.",
+      "Implemented authentication and authorisation with Keycloak (OAuth 2.0 / OpenID Connect).",
+      "Built reusable UI components on Radix UI primitives, with dynamic forms in Formik and React Hook Form.",
+    ],
     stack: [
       "React",
       "TypeScript",
-      "TanStack Query",
+      "Node.js",
+      "Express",
+      "React Query",
       "Redux",
       "React Hook Form",
+      "Formik",
+      "Radix UI",
       "React Router",
       "Jest",
       "Lighthouse",
@@ -54,11 +63,13 @@ export const experience = [
   },
   {
     index: "2",
-    role: "Freelance Full-Stack Developer",
-    org: "Self-employed",
+    role: "Mid/Junior Full Stack Developer",
+    org: "Hearing Minds",
     period: "Nov 2024 — May 2025",
-    summary:
-      "Delivered responsive full-stack web applications for clients using the MERN stack from development to deployment.",
+    points: [
+      "Delivered responsive full-stack web applications for clients using the MERN stack.",
+      "Managed project planning and delivery independently using Scrum in a client-facing role.",
+    ],
     stack: [
       "React",
       "Node.js",
@@ -73,18 +84,20 @@ export const experience = [
     index: "3",
     role: "C Programmer Intern",
     org: "PL Multimedia",
-    period: "Jul 2023 — Sept 2024",
-    summary:
-      "Developed systems-level software and optimized computation in UNIX environments.",
+    period: "Jul 2023 — Sep 2024",
+    points: [
+      "Implemented multi-threaded and multi-process C programs in UNIX environments, and developed an image-processing program that improved computation efficiency.",
+    ],
     stack: ["C", "UNIX", "POSIX Threads", "CUDA"],
   },
   {
     index: "4",
     role: "Design Intern",
     org: "My Second Teacher",
-    period: "Mar 2023 — Sept 2024",
-    summary:
-      "Created digital designs and collaborated with cross-functional and international teams.",
+    period: "Mar 2023 — Sep 2024",
+    points: [
+      "Produced design concepts in Adobe Creative Suite and presented them to team leads.",
+    ],
     stack: ["Adobe Photoshop", "Adobe Illustrator"],
   },
 ];

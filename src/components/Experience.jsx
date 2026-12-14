@@ -21,7 +21,11 @@ export default function Experience() {
                     {job.period}
                   </span>
                 </div>
-                <p className="mt-2 text-sm text-paper-dim leading-relaxed">{job.summary}</p>
+                <ul className="mt-2 list-disc space-y-1 pl-4 text-sm text-paper-dim leading-relaxed marker:text-paper-faint">
+                  {job.points.map((point) => (
+                    <li key={point}>{point}</li>
+                  ))}
+                </ul>
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {job.stack.map((s) => (
                     <li
